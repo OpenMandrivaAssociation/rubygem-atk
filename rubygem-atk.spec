@@ -3,7 +3,7 @@
 Summary:	Ruby binding of ATK-1.0.x
 Name:		rubygem-atk
 Version:	3.4.9
-Release:	1
+Release:	2
 Group:		Development/Ruby
 License:	GPLv2+ or Ruby
 URL:		https://ruby-gnome2.sourceforge.jp/
